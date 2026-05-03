@@ -1,0 +1,80 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:generateDebugRFile
+> Task :app:mergeDebugAssets
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:compileDebugJavaWithJavac FAILED
+.\gradlew : 
+At line:1 char:1
++ .\gradlew 
+assembleDebug > 
+build_output.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (:String) [],    
+ RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:compileDebug
+JavaWithJavac'.
+> Could not resolve 
+all files for 
+configuration 
+':app:androidJdkImage'.
+   > Failed to 
+transform core-for-syst
+em-modules.jar to 
+match attributes {artif
+actType=_internal_andro
+id_jdk_image, org.gradl
+e.libraryelements=jar, 
+org.gradle.usage=java-r
+untime}.
+      > Execution 
+failed for 
+JdkImageTransform: C:\U
+sers\ASUS\AppData\Local
+\Android\Sdk\platforms\
+android-36.1\core-for-s
+ystem-modules.jar.
+         > jlink 
+executable C:\Users\ASU
+S\.antigravity\extensio
+ns\redhat.java-1.53.0-w
+in32-x64\jre\21.0.10-wi
+n32-x86_64\bin\jlink.ex
+e does not exist.
+
+* Try:
+> Run with 
+--stacktrace option to 
+get the stack trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights from 
+a Build Scan (powered 
+by Develocity).
+> Get more help at http
+s://help.gradle.org.
+
+BUILD FAILED in 1m 15s
+8 actionable tasks: 8 executed
